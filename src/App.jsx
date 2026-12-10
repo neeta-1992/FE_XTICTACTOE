@@ -125,18 +125,15 @@ function App() {
                 {/* Score Section */}
                 <div className="score-section">
                     <div className="score-card">
-                        <span className="score-label">X:</span>
-                        <strong>{scores.X}</strong>
+                        <span className="score-label">X: {scores.X}</span>
                     </div>
 
                     <div className="score-card">
-                        <span className="score-label">Draws:</span>
-                        <strong>{scores.draws}</strong>
+                        <span className="score-label">Draws: {scores.draws}</span>
                     </div>
 
                     <div className="score-card">
-                        <span className="score-label">O:</span>
-                        <strong>{scores.O}</strong>
+                        <span className="score-label">O: {scores.O}</span>
                     </div>
                 </div>
 
