@@ -1,0 +1,205 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6fa;
+    color: #111827;
+}
+
+/* Main Container */
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* Game Card */
+.game-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 28px;
+    background-color: #ffffff;
+    border: 1px solid #e8eaf0;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.header p {
+    font-size: 14px;
+    color: #718096;
+    margin: 0;
+}
+
+/* Score Section */
+.score-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.score-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px 10px;
+    background-color: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.score-label {
+    font-size: 14px;
+    color: #718096;
+    font-weight: 600;
+}
+
+.score-card strong {
+    font-size: 24px;
+    color: #111827;
+}
+
+/* Turn Message */
+.turn-message {
+    text-align: center;
+    padding: 13px;
+    margin-bottom: 18px;
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Game Board */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 22px;
+}
+
+/* Game Cells */
+.cell {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8fafc;
+    border: 2px solid #e2e5eb;
+    border-radius: 12px;
+    font-size: 42px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cell:not(:disabled):hover {
+    background-color: #eff6ff;
+    border-color: #93c5fd;
+}
+
+.cell:disabled {
+    cursor: default;
+}
+
+/* X and O Colors */
+.x-cell {
+    color: #2563eb;
+}
+
+.o-cell {
+    color: #e11d48;
+}
+
+/* Winning Cells */
+.winning-cell {
+    background-color: #dcfce7 !important;
+    border-color: #22c55e !important;
+    color: #15803d !important;
+}
+
+/* Game Action Buttons */
+.game-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.game-actions button {
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Restart Button */
+.restart-button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+}
+
+.restart-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Reset Button */
+.reset-button {
+    background-color: #ffffff;
+    color: #111827;
+    border: 1px solid #e2e5eb;
+}
+
+.reset-button:hover {
+    background-color: #f3f4f6;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .game-card {
+        padding: 22px 16px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .cell {
+        font-size: 34px;
+    }
+
+    .game-actions {
+        flex-direction: column;
+    }
+
+    .game-actions button {
+        width: 100%;
+    }
+}
